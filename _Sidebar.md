@@ -1,4 +1,4 @@
-**### Other Pages**
+### Other Pages
 
 * SRS
 * Meeting Agenda
