@@ -5,4 +5,4 @@
 * **[Meeting Minute](https://github.com/JumarAlam/CSE-327/wiki/Meeting-Minute)**
 * **[Coding Standard](https://github.com/JumarAlam/CSE-327/wiki/Coding-Standard)**
 * **[Documentation Tool](https://github.com/JumarAlam/CSE-327/wiki/Documentation-Tool)**
-* User Story
+* **[User Story](https://github.com/JumarAlam/CSE-327/wiki/User-Story)**
